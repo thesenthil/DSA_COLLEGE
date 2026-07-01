@@ -1,0 +1,40 @@
+class Node{
+    int data;
+    Node left;
+    Node right; 
+    Node(int data)
+    {
+        this.data=data;  //or data=data;
+        this.left=null;  // or left=null;
+        this.right=null; // or right=null;
+    }
+}
+public class BinaryTree{
+    Node root;
+    public BinaryTree()
+    {
+        root=null; // initially the binary tree is empty
+    }
+    public static void main(String[] args) {
+        BinaryTree tree= new BinaryTree();  // bt is empty binary tree
+        System.out.println(tree.root);
+        tree.root= new Node(10);
+        System.out.println(tree.root);
+        // pushing left and right child to the root node
+        tree.root.left= new Node(20);
+        tree.root.right= new Node(30);
+        tree.root.left.left= new Node(40);
+        tree.root.left.right= new Node(50);
+        tree.root.right.left= new Node(60);
+        tree.root.right.right= new Node(70);
+        System.out.println("root node: " + tree.root.data);
+        System.out.println("Left child of root: " + tree.root.left.data);
+        System.out.println("Right child of root: " + tree.root.right.data);
+        System.out.println("Left child of left child: " + tree.root.left.left.data);
+        System.out.println("Right child of left child: " + tree.root.left.right.data);
+        System.out.println("Left child of right child: " + tree.root.right.left.data);
+        System.out.println("Right child of right child: " + tree.root.right.right.data);
+    }
+}
+
+        
